@@ -1,0 +1,1818 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fiosan — Fisioteràpia i Osteopatia | Terrassa</title>
+  <meta name="description" content="Fisioterapia y osteopatía en Terrassa. Atención personalizada, sin listas de espera. Carretera Matadepera 305. Reserva online ahora." />
+  <meta name="keywords" content="fisioterapia Terrassa, osteopatía Terrassa, fisioterapeuta Terrassa, Fiosan, dolor espalda Terrassa" />
+
+  <!-- Schema SEO Local -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalBusiness",
+    "name": "Fiosan — Fisioteràpia i Osteopatia",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Carretera Matadepera, 305, local",
+      "addressLocality": "Terrassa",
+      "addressRegion": "Barcelona",
+      "addressCountry": "ES"
+    },
+    "telephone": "+34633562964",
+    "url": "https://fiosan.com",
+    "sameAs": ["https://www.facebook.com/people/Fiosan/100063927045512/"],
+    "openingHours": "Mo-Fr 09:00-20:00",
+    "priceRange": "€€"
+  }
+  </script>
+
+  <!-- Schema FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "¿Cuánto cuesta la primera visita?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "La primera visita incluye valoración completa y primera sesión de tratamiento. Consulta el precio actualizado por teléfono o al reservar — siempre sin sorpresas."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Necesito derivación médica?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Puedes venir directamente sin receta ni derivación. Si tienes informes o pruebas de imagen, tráelos — ayudan a orientar mejor el tratamiento."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ── TOKENS ── */
+    :root {
+      --white:       #FFFFFF;
+      --off-white:   #F4F7FA;
+      --stone-light: #DDE5EE;
+      --stone:       #8A9BB0;
+      --stone-dark:  #4A5D72;
+      --ink:         #111C2E;
+      --ink-soft:    #364A60;
+      --garnet:      #1A6E7E;
+      --garnet-dark: #134F5C;
+      --garnet-light:#2A9DB3;
+
+      /* Brand navy (logo text) */
+      --navy:        #162351;
+      --navy-dark:   #0D1733;
+      --teal:        #1A9BAB;
+      --teal-light:  #2EC0D4;
+
+      --font-body:   'DM Sans', sans-serif;
+      --font-display:'DM Serif Display', serif;
+
+      --r-sm:  6px;
+      --r-md: 12px;
+      --r-lg: 20px;
+
+      --shadow-sm: 0 2px 8px rgba(28,25,23,.07);
+      --shadow-md: 0 8px 32px rgba(28,25,23,.10);
+      --shadow-lg: 0 20px 60px rgba(28,25,23,.13);
+
+      --nav-h: 72px;
+    }
+
+    /* ── RESET ── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      font-family: var(--font-body);
+      color: var(--ink);
+      background: var(--white);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    img { display: block; max-width: 100%; height: auto; }
+    a { color: inherit; text-decoration: none; }
+    button { cursor: pointer; border: none; background: none; font: inherit; }
+    ul { list-style: none; }
+
+    /* ── LAYOUT UTILS ── */
+    .container {
+      width: min(1160px, 100%);
+      padding-inline: clamp(20px, 5vw, 60px);
+      margin-inline: auto;
+    }
+    .section { padding-block: clamp(64px, 9vw, 120px); }
+    .section--alt { background: var(--off-white); }
+
+    /* ── TYPOGRAPHY ── */
+    .display {
+      font-family: var(--font-display);
+      font-size: clamp(2.4rem, 5.5vw, 4.4rem);
+      line-height: 1.08;
+      letter-spacing: -.02em;
+    }
+    .display em { font-style: italic; color: var(--teal); }
+    .heading-2 {
+      font-family: var(--font-display);
+      font-size: clamp(1.75rem, 3.5vw, 2.8rem);
+      line-height: 1.15;
+      letter-spacing: -.02em;
+    }
+    .heading-3 {
+      font-family: var(--font-display);
+      font-size: clamp(1.25rem, 2.2vw, 1.6rem);
+      line-height: 1.2;
+    }
+    .body-lg {
+      font-size: clamp(1rem, 1.6vw, 1.125rem);
+      line-height: 1.7;
+      color: var(--ink-soft);
+      font-weight: 300;
+    }
+    .body-sm {
+      font-size: .875rem;
+      line-height: 1.6;
+      color: var(--stone-dark);
+    }
+    .label {
+      font-size: .75rem;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      font-weight: 500;
+      color: var(--teal);
+    }
+
+    /* ── BUTTONS ── */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 28px;
+      border-radius: var(--r-sm);
+      font-weight: 500;
+      font-size: .95rem;
+      transition: all .22s ease;
+      min-height: 44px;
+      white-space: nowrap;
+    }
+    .btn--primary {
+      background: var(--navy);
+      color: var(--white);
+      box-shadow: 0 4px 18px rgba(22,35,81,.28);
+    }
+    .btn--primary:hover {
+      background: var(--navy-dark);
+      transform: translateY(-1px);
+      box-shadow: 0 8px 28px rgba(22,35,81,.38);
+    }
+    .btn--outline {
+      border: 1.5px solid var(--navy);
+      color: var(--navy);
+      background: transparent;
+    }
+    .btn--outline:hover {
+      background: var(--navy);
+      color: var(--white);
+    }
+    .btn--ghost {
+      color: var(--navy);
+      padding-inline: 4px;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+    .btn svg { width: 18px; height: 18px; flex-shrink: 0; }
+
+    /* ════════════════════════════════════════
+       NAVBAR
+    ════════════════════════════════════════ */
+    .nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 900;
+      height: var(--nav-h);
+      display: flex;
+      align-items: center;
+      transition: background .3s, box-shadow .3s;
+    }
+    .nav.scrolled {
+      background: rgba(255,255,255,.97);
+      backdrop-filter: blur(12px);
+      box-shadow: var(--shadow-sm);
+    }
+    .nav__inner {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: 32px;
+    }
+    .nav__logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+    .nav__logo-mark {
+      width: 36px;
+      height: 36px;
+      background: var(--navy);
+      border-radius: 8px;
+      display: grid;
+      place-items: center;
+    }
+    .nav__logo-mark svg { width: 22px; height: 22px; }
+    .nav__logo-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1;
+    }
+    .nav__logo-name {
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      color: var(--ink);
+    }
+    .nav__logo-sub {
+      font-size: .68rem;
+      letter-spacing: .08em;
+      color: var(--stone);
+      text-transform: uppercase;
+    }
+
+    .nav__links {
+      display: flex;
+      gap: 28px;
+      margin-left: auto;
+      align-items: center;
+    }
+    .nav__link {
+      font-size: .875rem;
+      font-weight: 400;
+      color: var(--ink-soft);
+      transition: color .2s;
+    }
+    .nav__link:hover { color: var(--teal); }
+
+    /* Language selector */
+    .lang-selector {
+      display: flex;
+      gap: 2px;
+      background: var(--stone-light);
+      border-radius: 6px;
+      padding: 3px;
+    }
+    .lang-btn {
+      padding: 4px 9px;
+      border-radius: 4px;
+      font-size: .75rem;
+      font-weight: 500;
+      letter-spacing: .06em;
+      color: var(--stone-dark);
+      transition: all .18s;
+      min-height: 28px;
+    }
+    .lang-btn.active {
+      background: var(--white);
+      color: var(--navy);
+      box-shadow: var(--shadow-sm);
+    }
+    .lang-btn:hover:not(.active) { color: var(--ink); }
+
+    /* Hamburger */
+    .nav__hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      padding: 8px;
+      margin-left: auto;
+    }
+    .nav__hamburger span {
+      display: block;
+      width: 22px;
+      height: 2px;
+      background: var(--ink);
+      border-radius: 2px;
+      transition: all .3s;
+    }
+    .nav__hamburger.open span:nth-child(1) { transform: rotate(45deg) translate(5px,5px); }
+    .nav__hamburger.open span:nth-child(2) { opacity: 0; }
+    .nav__hamburger.open span:nth-child(3) { transform: rotate(-45deg) translate(5px,-5px); }
+
+    /* Mobile menu */
+    .nav__mobile {
+      display: none;
+      position: fixed;
+      top: var(--nav-h);
+      left: 0; right: 0;
+      background: var(--white);
+      box-shadow: var(--shadow-md);
+      padding: 24px 20px 28px;
+      flex-direction: column;
+      gap: 20px;
+      z-index: 899;
+    }
+    .nav__mobile.open { display: flex; }
+    .nav__mobile .nav__link { font-size: 1rem; padding: 6px 0; border-bottom: 1px solid var(--stone-light); }
+    .nav__mobile .lang-selector { align-self: flex-start; }
+    .nav__mobile .btn { align-self: flex-start; }
+
+    /* ════════════════════════════════════════
+       HERO
+    ════════════════════════════════════════ */
+    .hero {
+      position: relative;
+      min-height: 100svh;
+      display: flex;
+      align-items: center;
+      padding-top: var(--nav-h);
+      overflow: hidden;
+    }
+    .hero__bg {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(110deg, rgba(247,245,242,.97) 0%, rgba(247,245,242,.94) 45%, rgba(247,245,242,.72) 70%, rgba(247,245,242,.3) 100%),
+        url('https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=1600&q=80&auto=format&fit=crop') center/cover no-repeat;
+    }
+    .hero__content {
+      position: relative;
+      z-index: 2;
+      max-width: 620px;
+    }
+    .hero__label { margin-bottom: 20px; }
+    .hero__title { margin-bottom: 24px; }
+    .hero__body {
+      margin-bottom: 36px;
+      max-width: 480px;
+    }
+    .hero__actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+    }
+    .hero__badge {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--white);
+      border: 1px solid var(--stone-light);
+      padding: 10px 16px;
+      border-radius: 50px;
+      box-shadow: var(--shadow-sm);
+    }
+    .hero__badge-stars { color: #F59E0B; font-size: .85rem; letter-spacing: -1px; }
+    .hero__badge-text { font-size: .8rem; color: var(--ink-soft); }
+    .hero__badge-text strong { color: var(--ink); font-weight: 600; }
+
+    .hero__scroll {
+      position: absolute;
+      bottom: 32px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      opacity: .5;
+      animation: bounce 2s infinite;
+    }
+    .hero__scroll span { font-size: .7rem; letter-spacing: .1em; color: var(--stone-dark); }
+    @keyframes bounce { 0%,100%{transform:translateX(-50%) translateY(0)} 50%{transform:translateX(-50%) translateY(6px)} }
+
+    /* ════════════════════════════════════════
+       TRUST STRIP
+    ════════════════════════════════════════ */
+    .trust {
+      background: var(--ink);
+      padding-block: 48px;
+    }
+    .trust__grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 2px;
+    }
+    .trust__item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 10px;
+      padding: 24px 16px;
+      position: relative;
+    }
+    .trust__item:not(:last-child)::after {
+      content: '';
+      position: absolute;
+      right: 0; top: 20%; bottom: 20%;
+      width: 1px;
+      background: rgba(255,255,255,.12);
+    }
+    .trust__icon {
+      width: 44px;
+      height: 44px;
+      background: rgba(255,255,255,.07);
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      color: var(--teal-light);
+    }
+    .trust__icon svg { width: 22px; height: 22px; }
+    .trust__num {
+      font-family: var(--font-display);
+      font-size: 2rem;
+      color: var(--white);
+      line-height: 1;
+    }
+    .trust__desc {
+      font-size: .78rem;
+      color: rgba(255,255,255,.55);
+      letter-spacing: .04em;
+    }
+
+    /* ════════════════════════════════════════
+       SERVICES
+    ════════════════════════════════════════ */
+    .services__header {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: end;
+      margin-bottom: 60px;
+    }
+    .services__grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .service-card {
+      background: var(--white);
+      border: 1px solid var(--stone-light);
+      border-radius: var(--r-md);
+      padding: 32px 28px;
+      transition: all .25s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    .service-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 3px;
+      height: 0;
+      background: var(--teal);
+      transition: height .3s ease;
+    }
+    .service-card:hover { box-shadow: var(--shadow-md); transform: translateY(-3px); border-color: transparent; }
+    .service-card:hover::before { height: 100%; }
+    .service-card__icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 10px;
+      background: var(--off-white);
+      display: grid;
+      place-items: center;
+      margin-bottom: 20px;
+      color: var(--teal);
+      transition: background .25s;
+    }
+    .service-card__icon svg { width: 24px; height: 24px; }
+    .service-card:hover .service-card__icon { background: rgba(26,155,171,.12); }
+    .service-card__title { margin-bottom: 10px; }
+    .service-card--featured {
+      background: var(--navy);
+      color: var(--white);
+      border-color: transparent;
+    }
+    .service-card--featured .service-card__icon { background: rgba(255,255,255,.12); color: var(--teal-light); }
+    .service-card--featured .body-sm { color: rgba(255,255,255,.7); }
+    .service-card--featured .heading-3 { color: var(--white); }
+    .service-card--featured::before { background: rgba(255,255,255,.3); }
+
+    /* ════════════════════════════════════════
+       HOW IT WORKS
+    ════════════════════════════════════════ */
+    .how__inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: clamp(40px, 6vw, 100px);
+      align-items: center;
+    }
+    .how__image {
+      position: relative;
+      border-radius: var(--r-lg);
+      overflow: hidden;
+      aspect-ratio: 4/5;
+    }
+    .how__image img {
+      width: 100%; height: 100%;
+      object-fit: cover;
+    }
+    .how__image-badge {
+      position: absolute;
+      bottom: 24px; left: 24px;
+      background: var(--white);
+      padding: 14px 18px;
+      border-radius: var(--r-sm);
+      box-shadow: var(--shadow-md);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .how__image-badge-dot {
+      width: 10px; height: 10px;
+      border-radius: 50%;
+      background: #10B981;
+      box-shadow: 0 0 0 3px rgba(16,185,129,.2);
+    }
+    .how__steps { display: flex; flex-direction: column; gap: 8px; }
+    .step {
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+      padding: 20px 0;
+      border-bottom: 1px solid var(--stone-light);
+    }
+    .step:last-child { border-bottom: none; }
+    .step__num {
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      color: var(--teal);
+      opacity: .35;
+      min-width: 28px;
+      line-height: 1.3;
+    }
+    .step__body { flex: 1; }
+    .step__title { font-weight: 500; margin-bottom: 6px; }
+
+    /* ════════════════════════════════════════
+       TESTIMONIALS
+    ════════════════════════════════════════ */
+    .testimonials__header { text-align: center; margin-bottom: 56px; }
+    .testimonials__grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .testimonial-card {
+      background: var(--white);
+      border: 1px solid var(--stone-light);
+      border-radius: var(--r-md);
+      padding: 32px 28px;
+      position: relative;
+    }
+    .testimonial-card__quote {
+      font-size: 2.5rem;
+      color: var(--teal);
+      opacity: .2;
+      font-family: Georgia, serif;
+      line-height: 1;
+      margin-bottom: -8px;
+    }
+    .testimonial-card__text {
+      font-size: .95rem;
+      line-height: 1.7;
+      color: var(--ink-soft);
+      margin-bottom: 24px;
+    }
+    .testimonial-card__author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .testimonial-card__avatar {
+      width: 40px; height: 40px;
+      border-radius: 50%;
+      background: var(--stone-light);
+      display: grid;
+      place-items: center;
+      font-family: var(--font-display);
+      font-size: 1.1rem;
+      color: var(--teal);
+      flex-shrink: 0;
+    }
+    .testimonial-card__name { font-weight: 500; font-size: .875rem; }
+    .testimonial-card__stars { color: #F59E0B; font-size: .8rem; letter-spacing: -1px; }
+
+    /* ════════════════════════════════════════
+       FAQ
+    ════════════════════════════════════════ */
+    .faq__inner {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: clamp(40px, 6vw, 100px);
+    }
+    .faq__sidebar { position: sticky; top: calc(var(--nav-h) + 24px); align-self: start; }
+    .faq__list { display: flex; flex-direction: column; gap: 4px; }
+    .faq__item {
+      border: 1px solid var(--stone-light);
+      border-radius: var(--r-sm);
+      overflow: hidden;
+      background: var(--white);
+    }
+    .faq__question {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding: 20px 24px;
+      text-align: left;
+      font-weight: 500;
+      font-size: .95rem;
+      color: var(--ink);
+      transition: color .2s;
+    }
+    .faq__question:hover { color: var(--navy); }
+    .faq__chevron {
+      width: 20px; height: 20px;
+      flex-shrink: 0;
+      color: var(--stone);
+      transition: transform .3s, color .2s;
+    }
+    .faq__item.open .faq__chevron { transform: rotate(180deg); color: var(--teal); }
+    .faq__item.open .faq__question { color: var(--navy); }
+    .faq__answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height .35s ease, padding .35s ease;
+    }
+    .faq__answer-inner {
+      padding: 0 24px 20px;
+      font-size: .9rem;
+      line-height: 1.7;
+      color: var(--ink-soft);
+    }
+    .faq__item.open .faq__answer { max-height: 300px; }
+
+    /* ════════════════════════════════════════
+       CONTACT + MAP
+    ════════════════════════════════════════ */
+    .contact__inner {
+      display: grid;
+      grid-template-columns: 1fr 1.4fr;
+      gap: clamp(40px, 5vw, 80px);
+      align-items: start;
+    }
+    .contact__info { display: flex; flex-direction: column; gap: 28px; }
+    .contact__detail {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
+    .contact__detail-icon {
+      width: 40px; height: 40px;
+      border-radius: 8px;
+      background: rgba(26,155,171,.1);
+      display: grid;
+      place-items: center;
+      color: var(--teal);
+      flex-shrink: 0;
+    }
+    .contact__detail-icon svg { width: 18px; height: 18px; }
+    .contact__detail-label { font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: var(--stone); margin-bottom: 2px; }
+    .contact__detail-value { font-size: .95rem; color: var(--ink); font-weight: 400; }
+    .map-wrapper {
+      border-radius: var(--r-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      height: 360px;
+    }
+    .map-wrapper iframe { width: 100%; height: 100%; border: none; display: block; }
+
+    /* ════════════════════════════════════════
+       BOOKING
+    ════════════════════════════════════════ */
+    .booking { background: var(--ink); }
+    .booking__header { text-align: center; margin-bottom: 40px; }
+    .booking__header .heading-2 { color: var(--white); }
+    .booking__header .body-lg { color: rgba(255,255,255,.55); }
+    .booking__label { color: var(--teal-light); }
+
+    /* ════════════════════════════════════════
+       FOOTER
+    ════════════════════════════════════════ */
+    .footer {
+      background: #111110;
+      color: rgba(255,255,255,.5);
+      padding-block: 40px;
+    }
+    .footer__inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .footer__brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .footer__brand-mark {
+      width: 30px; height: 30px;
+      background: var(--navy);
+      border-radius: 6px;
+      display: grid;
+      place-items: center;
+    }
+    .footer__brand-mark svg { width: 18px; height: 18px; }
+    .footer__name {
+      font-family: var(--font-display);
+      font-size: 1rem;
+      color: var(--white);
+    }
+    .footer__legal { font-size: .78rem; }
+    .footer__socials { display: flex; gap: 14px; }
+    .footer__social {
+      width: 36px; height: 36px;
+      border-radius: 8px;
+      background: rgba(255,255,255,.06);
+      display: grid;
+      place-items: center;
+      color: rgba(255,255,255,.5);
+      transition: all .2s;
+    }
+    .footer__social:hover { background: var(--navy); color: var(--white); }
+    .footer__social svg { width: 16px; height: 16px; }
+
+    /* ════════════════════════════════════════
+       WHATSAPP FLOAT
+    ════════════════════════════════════════ */
+    .whatsapp-btn {
+      position: fixed;
+      bottom: 24px; right: 24px;
+      z-index: 800;
+      width: 56px; height: 56px;
+      border-radius: 50%;
+      background: #25D366;
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 20px rgba(37,211,102,.45);
+      transition: transform .2s, box-shadow .2s;
+      text-decoration: none;
+    }
+    .whatsapp-btn:hover {
+      transform: scale(1.08);
+      box-shadow: 0 8px 32px rgba(37,211,102,.5);
+    }
+    .whatsapp-btn svg { width: 28px; height: 28px; }
+
+    /* ════════════════════════════════════════
+       MID-PAGE CTA BANNER
+    ════════════════════════════════════════ */
+    .cta-banner {
+      background: var(--navy);
+      padding-block: 60px;
+    }
+    .cta-banner__inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 32px;
+      flex-wrap: wrap;
+    }
+    .cta-banner__title {
+      font-family: var(--font-display);
+      font-size: clamp(1.5rem, 3vw, 2.2rem);
+      color: var(--white);
+      max-width: 500px;
+    }
+    .cta-banner .btn--white {
+      background: var(--white);
+      color: var(--navy);
+      font-weight: 600;
+    }
+    .cta-banner .btn--white:hover { background: var(--off-white); }
+
+    /* ════════════════════════════════════════
+       RESPONSIVE
+    ════════════════════════════════════════ */
+    @media (max-width: 1023px) {
+      .services__header { grid-template-columns: 1fr; gap: 16px; }
+      .services__grid { grid-template-columns: repeat(2, 1fr); }
+      .how__inner { grid-template-columns: 1fr; }
+      .how__image { max-height: 340px; aspect-ratio: 16/9; }
+      .testimonials__grid { grid-template-columns: 1fr 1fr; }
+      .faq__inner { grid-template-columns: 1fr; }
+      .faq__sidebar { position: static; }
+      .contact__inner { grid-template-columns: 1fr; }
+      .trust__grid { grid-template-columns: repeat(2, 1fr); }
+      .trust__item:nth-child(2)::after { display: none; }
+    }
+
+    @media (max-width: 767px) {
+      :root { --nav-h: 64px; }
+      .nav__links { display: none; }
+      .nav__hamburger { display: flex; }
+      .services__grid { grid-template-columns: 1fr; }
+      .testimonials__grid { grid-template-columns: 1fr; }
+      .trust__grid { grid-template-columns: repeat(2, 1fr); }
+      .trust__item::after { display: none !important; }
+      .footer__inner { flex-direction: column; text-align: center; }
+      .cta-banner__inner { flex-direction: column; text-align: center; }
+      .hero__actions { flex-direction: column; align-items: flex-start; }
+    }
+
+    @media (max-width: 479px) {
+      .trust__grid { grid-template-columns: repeat(2, 1fr); gap: 1px; }
+      .map-wrapper { height: 260px; }
+      .hero__badge { flex-wrap: wrap; }
+    }
+
+    /* ════════════════════════════════════════
+       HIDDEN LANG CONTENT
+    ════════════════════════════════════════ */
+    [data-lang] { display: none; }
+    [data-lang].active { display: block; }
+    span[data-lang].active { display: inline; }
+
+    /* Inline multilang */
+    .ml { display: none; }
+    .ml.active { display: contents; }
+  </style>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════
+     NAVBAR
+══════════════════════════════════════ -->
+<nav class="nav" id="mainNav">
+  <div class="container">
+    <div class="nav__inner">
+      <!-- Logo -->
+      <a href="#" class="nav__logo">
+        <div class="nav__logo-mark">
+          <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2C8 2 4 6 4 10c0 5 8 12 8 12s8-7 8-12c0-4-4-8-8-8z"/>
+            <path d="M12 7v5M9.5 9.5l2.5 2.5 2.5-2.5"/>
+          </svg>
+        </div>
+        <div class="nav__logo-text">
+          <span class="nav__logo-name">Fiosan</span>
+          <span class="nav__logo-sub">Fisioteràpia · Osteopatia</span>
+        </div>
+      </a>
+
+      <!-- Desktop links -->
+      <ul class="nav__links">
+        <li><a href="#servicios" class="nav__link" data-nav="services">Servicios</a></li>
+        <li><a href="#como-funciona" class="nav__link" data-nav="how">Cómo funciona</a></li>
+        <li><a href="#faq" class="nav__link" data-nav="faq">FAQ</a></li>
+        <li><a href="#contacto" class="nav__link" data-nav="contact">Contacto</a></li>
+        <li>
+          <div class="lang-selector" id="langSelector">
+            <button class="lang-btn" data-lang-select="ca">CA</button>
+            <button class="lang-btn active" data-lang-select="es">ES</button>
+            <button class="lang-btn" data-lang-select="en">EN</button>
+          </div>
+        </li>
+        <li><a href="#reserva" class="btn btn--primary" id="navCta">Reservar cita</a></li>
+      </ul>
+
+      <!-- Hamburger -->
+      <button class="nav__hamburger" id="hamburger" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile menu -->
+<div class="nav__mobile" id="mobileMenu">
+  <a href="#servicios" class="nav__link" data-nav="services">Servicios</a>
+  <a href="#como-funciona" class="nav__link" data-nav="how">Cómo funciona</a>
+  <a href="#faq" class="nav__link" data-nav="faq">FAQ</a>
+  <a href="#contacto" class="nav__link" data-nav="contact">Contacto</a>
+  <div class="lang-selector" id="langSelectorMobile">
+    <button class="lang-btn" data-lang-select="ca">CA</button>
+    <button class="lang-btn active" data-lang-select="es">ES</button>
+    <button class="lang-btn" data-lang-select="en">EN</button>
+  </div>
+  <a href="#reserva" class="btn btn--primary" id="mobileNavCta">Reservar cita</a>
+</div>
+
+
+<!-- ══════════════════════════════════════
+     HERO
+══════════════════════════════════════ -->
+<section class="hero" id="inicio">
+  <div class="hero__bg"></div>
+  <div class="container">
+    <div class="hero__content">
+
+      <p class="label hero__label">
+        <span class="ml active" data-lang="es">Terrassa · Carretera Matadepera</span>
+        <span class="ml" data-lang="ca">Terrassa · Carretera Matadepera</span>
+        <span class="ml" data-lang="en">Terrassa · Carretera Matadepera</span>
+      </p>
+
+      <h1 class="display hero__title">
+        <span class="ml active" data-lang="es">Recupera tu cuerpo.<br><em>Sin esperas.</em><br>Sin protocolos masificados.</span>
+        <span class="ml" data-lang="ca">Recupera el teu cos.<br><em>Sense esperes.</em><br>Sense protocols massificats.</span>
+        <span class="ml" data-lang="en">Recover your body.<br><em>No waiting.</em><br>No crowded protocols.</span>
+      </h1>
+
+      <p class="body-lg hero__body">
+        <span class="ml active" data-lang="es">Fisioterapia y osteopatía en Terrassa. Atención personalizada donde eres el único paciente de la hora — no uno más en la lista.</span>
+        <span class="ml" data-lang="ca">Fisioteràpia i osteopatia a Terrassa. Atenció personalitzada on ets l'únic pacient de l'hora — no un més a la llista.</span>
+        <span class="ml" data-lang="en">Physiotherapy and osteopathy in Terrassa. Personalised care where you're the only patient in the room — not just a name on a list.</span>
+      </p>
+
+      <div class="hero__actions">
+        <a href="#reserva" class="btn btn--primary">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+          <span class="ml active" data-lang="es">Reservar primera cita</span>
+          <span class="ml" data-lang="ca">Reservar primera visita</span>
+          <span class="ml" data-lang="en">Book first appointment</span>
+        </a>
+
+        <div class="hero__badge">
+          <span class="hero__badge-stars">★★★★★</span>
+          <span class="hero__badge-text">
+            <span class="ml active" data-lang="es"><strong>100% recomendado</strong> · Facebook</span>
+            <span class="ml" data-lang="ca"><strong>100% recomanat</strong> · Facebook</span>
+            <span class="ml" data-lang="en"><strong>100% recommended</strong> · Facebook</span>
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero__scroll">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+    <span>Scroll</span>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     TRUST STRIP
+══════════════════════════════════════ -->
+<div class="trust">
+  <div class="container">
+    <div class="trust__grid">
+
+      <div class="trust__item">
+        <div class="trust__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 22s-8-5.8-8-12a8 8 0 0 1 16 0c0 6.2-8 12-8 12z"/></svg>
+        </div>
+        <span class="trust__num">+10</span>
+        <span class="trust__desc">
+          <span class="ml active" data-lang="es">Años de experiencia</span>
+          <span class="ml" data-lang="ca">Anys d'experiència</span>
+          <span class="ml" data-lang="en">Years of experience</span>
+        </span>
+      </div>
+
+      <div class="trust__item">
+        <div class="trust__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <span class="trust__num">7</span>
+        <span class="trust__desc">
+          <span class="ml active" data-lang="es">Servicios especializados</span>
+          <span class="ml" data-lang="ca">Serveis especialitzats</span>
+          <span class="ml" data-lang="en">Specialised services</span>
+        </span>
+      </div>
+
+      <div class="trust__item">
+        <div class="trust__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0 1 12 2.944a11.955 11.955 0 0 1-8.618 3.04A12.02 12.02 0 0 0 3 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+        </div>
+        <span class="trust__num">100%</span>
+        <span class="trust__desc">
+          <span class="ml active" data-lang="es">Pacientes satisfechos</span>
+          <span class="ml" data-lang="ca">Pacients satisfets</span>
+          <span class="ml" data-lang="en">Satisfied patients</span>
+        </span>
+      </div>
+
+      <div class="trust__item">
+        <div class="trust__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/></svg>
+        </div>
+        <span class="trust__num">1:1</span>
+        <span class="trust__desc">
+          <span class="ml active" data-lang="es">Atención exclusiva por sesión</span>
+          <span class="ml" data-lang="ca">Atenció exclusiva per sessió</span>
+          <span class="ml" data-lang="en">Exclusive care per session</span>
+        </span>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════
+     SERVICES
+══════════════════════════════════════ -->
+<section class="section section--alt" id="servicios">
+  <div class="container">
+
+    <div class="services__header">
+      <div>
+        <p class="label" style="margin-bottom:12px">
+          <span class="ml active" data-lang="es">Servicios</span>
+          <span class="ml" data-lang="ca">Serveis</span>
+          <span class="ml" data-lang="en">Services</span>
+        </p>
+        <h2 class="heading-2">
+          <span class="ml active" data-lang="es">Todo lo que tu cuerpo necesita, en un solo lugar</span>
+          <span class="ml" data-lang="ca">Tot el que el teu cos necessita, en un sol lloc</span>
+          <span class="ml" data-lang="en">Everything your body needs, in one place</span>
+        </h2>
+      </div>
+      <p class="body-lg">
+        <span class="ml active" data-lang="es">Cada sesión parte de una valoración real de tu caso. Nada de protocolos genéricos — el tratamiento se adapta a ti.</span>
+        <span class="ml" data-lang="ca">Cada sessió parteix d'una valoració real del teu cas. Res de protocols genèrics — el tractament s'adapta a tu.</span>
+        <span class="ml" data-lang="en">Each session starts with a real assessment of your case. No generic protocols — the treatment adapts to you.</span>
+      </p>
+    </div>
+
+    <div class="services__grid">
+
+      <!-- Featured card -->
+      <div class="service-card service-card--featured">
+        <div class="service-card__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/><path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4"/><circle cx="20" cy="10" r="2"/></svg>
+        </div>
+        <h3 class="heading-3 service-card__title">
+          <span class="ml active" data-lang="es">Fisioterapia general</span>
+          <span class="ml" data-lang="ca">Fisioteràpia general</span>
+          <span class="ml" data-lang="en">General physiotherapy</span>
+        </h3>
+        <p class="body-sm">
+          <span class="ml active" data-lang="es">Tratamiento del dolor musculoesquelético, lesiones deportivas y recuperación postoperatoria con técnicas manuales avanzadas.</span>
+          <span class="ml" data-lang="ca">Tractament del dolor musculoesquelètic, lesions esportives i recuperació postoperatòria amb tècniques manuals avançades.</span>
+          <span class="ml" data-lang="en">Treatment of musculoskeletal pain, sports injuries and post-operative recovery using advanced manual techniques.</span>
+        </p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-card__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 2a10 10 0 1 0 10 10"/><path d="M12 6v6l4 2"/></svg>
+        </div>
+        <h3 class="heading-3 service-card__title">
+          <span class="ml active" data-lang="es">Osteopatía</span>
+          <span class="ml" data-lang="ca">Osteopatia</span>
+          <span class="ml" data-lang="en">Osteopathy</span>
+        </h3>
+        <p class="body-sm">
+          <span class="ml active" data-lang="es">Abordaje global del cuerpo. Tratamos la causa, no solo el síntoma: digestión, postura, cefaleas, tensión crónica.</span>
+          <span class="ml" data-lang="ca">Abordatge global del cos. Tractem la causa, no només el símptoma: digestió, postura, cefalees, tensió crònica.</span>
+          <span class="ml" data-lang="en">A whole-body approach. We treat the cause, not just the symptom: digestion, posture, headaches, chronic tension.</span>
+        </p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-card__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M2 12h20M12 2v20M4.93 4.93l14.14 14.14M19.07 4.93 4.93 19.07"/></svg>
+        </div>
+        <h3 class="heading-3 service-card__title">
+          <span class="ml active" data-lang="es">Punción seca</span>
+          <span class="ml" data-lang="ca">Punció seca</span>
+          <span class="ml" data-lang="en">Dry needling</span>
+        </h3>
+        <p class="body-sm">
+          <span class="ml active" data-lang="es">Liberación de puntos gatillo miofasciales. Muy eficaz en contracturas, dolor cervical y lumbalgia crónica.</span>
+          <span class="ml" data-lang="ca">Alliberament de punts gatell miofascials. Molt eficaç en contractures, dolor cervical i lumbàlgia crònica.</span>
+          <span class="ml" data-lang="en">Myofascial trigger point release. Highly effective for contractures, neck pain and chronic lower back pain.</span>
+        </p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-card__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4 12 14.01l-3-3"/></svg>
+        </div>
+        <h3 class="heading-3 service-card__title">
+          <span class="ml active" data-lang="es">Terapia manual</span>
+          <span class="ml" data-lang="ca">Teràpia manual</span>
+          <span class="ml" data-lang="en">Manual therapy</span>
+        </h3>
+        <p class="body-sm">
+          <span class="ml active" data-lang="es">Movilización articular y técnicas de tejido blando para recuperar el rango de movimiento y reducir el dolor.</span>
+          <span class="ml" data-lang="ca">Mobilització articular i tècniques de teixit tou per recuperar el rang de moviment i reduir el dolor.</span>
+          <span class="ml" data-lang="en">Joint mobilisation and soft tissue techniques to restore range of motion and reduce pain.</span>
+        </p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-card__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        </div>
+        <h3 class="heading-3 service-card__title">
+          <span class="ml active" data-lang="es">Reeducación postural</span>
+          <span class="ml" data-lang="ca">Reeducació postural</span>
+          <span class="ml" data-lang="en">Postural re-education</span>
+        </h3>
+        <p class="body-sm">
+          <span class="ml active" data-lang="es">Análisis y corrección de patrones posturales que generan dolor o lesiones recurrentes. Trabajo global y funcional.</span>
+          <span class="ml" data-lang="ca">Anàlisi i correcció de patrons posturals que generen dolor o lesions recurrents. Treball global i funcional.</span>
+          <span class="ml" data-lang="en">Analysis and correction of postural patterns causing pain or recurring injuries. Global and functional approach.</span>
+        </p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-card__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+        </div>
+        <h3 class="heading-3 service-card__title">
+          <span class="ml active" data-lang="es">Electroterapia</span>
+          <span class="ml" data-lang="ca">Electoteràpia</span>
+          <span class="ml" data-lang="en">Electrotherapy</span>
+        </h3>
+        <p class="body-sm">
+          <span class="ml active" data-lang="es">TENS, ultrasonidos y otras técnicas de electroterapia como complemento al tratamiento manual para acelerar la recuperación.</span>
+          <span class="ml" data-lang="ca">TENS, ultrasons i altres tècniques d'electoteràpia com a complement al tractament manual per accelerar la recuperació.</span>
+          <span class="ml" data-lang="en">TENS, ultrasound and other electrotherapy techniques as a complement to manual treatment to speed recovery.</span>
+        </p>
+      </div>
+
+      <div class="service-card" style="grid-column: span 3 / span 3;">
+        <div style="display:flex; align-items:center; gap:20px; flex-wrap:wrap;">
+          <div class="service-card__icon" style="margin-bottom:0; flex-shrink:0;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="2"/><path d="M9 12h6M9 16h4"/></svg>
+          </div>
+          <div style="flex:1; min-width:200px;">
+            <h3 class="heading-3 service-card__title">
+              <span class="ml active" data-lang="es">Valoración y diagnóstico</span>
+              <span class="ml" data-lang="ca">Valoració i diagnòstic</span>
+              <span class="ml" data-lang="en">Assessment & diagnosis</span>
+            </h3>
+            <p class="body-sm">
+              <span class="ml active" data-lang="es">Primera visita completa: anamnesis, pruebas funcionales y diseño de un plan de tratamiento personalizado para tu caso concreto.</span>
+              <span class="ml" data-lang="ca">Primera visita completa: anamnesi, proves funcionals i disseny d'un pla de tractament personalitzat per al teu cas concret.</span>
+              <span class="ml" data-lang="en">Full first visit: medical history, functional tests and a personalised treatment plan designed for your specific case.</span>
+            </p>
+          </div>
+          <a href="#reserva" class="btn btn--outline" style="flex-shrink:0;">
+            <span class="ml active" data-lang="es">Reservar valoración</span>
+            <span class="ml" data-lang="ca">Reservar valoració</span>
+            <span class="ml" data-lang="en">Book assessment</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     MID-PAGE CTA BANNER
+══════════════════════════════════════ -->
+<div class="cta-banner">
+  <div class="container">
+    <div class="cta-banner__inner">
+      <p class="cta-banner__title">
+        <span class="ml active" data-lang="es">¿Llevas tiempo aguantando ese dolor? Hoy puedes reservar sin esperas.</span>
+        <span class="ml" data-lang="ca">Fa temps que aguantes aquest dolor? Avui pots reservar sense esperes.</span>
+        <span class="ml" data-lang="en">Been putting up with that pain too long? You can book today with no waiting.</span>
+      </p>
+      <a href="#reserva" class="btn btn--white">
+        <span class="ml active" data-lang="es">Ver disponibilidad</span>
+        <span class="ml" data-lang="ca">Veure disponibilitat</span>
+        <span class="ml" data-lang="en">Check availability</span>
+      </a>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════
+     HOW IT WORKS
+══════════════════════════════════════ -->
+<section class="section" id="como-funciona">
+  <div class="container">
+    <div class="how__inner">
+
+      <div class="how__image">
+        <img
+          src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=80&auto=format&fit=crop"
+          alt="Fisioterapia en Terrassa — Fiosan"
+          loading="lazy"
+        />
+        <div class="how__image-badge">
+          <div class="how__image-badge-dot"></div>
+          <span class="body-sm">
+            <strong>
+              <span class="ml active" data-lang="es">Reserva online disponible</span>
+              <span class="ml" data-lang="ca">Reserva online disponible</span>
+              <span class="ml" data-lang="en">Online booking available</span>
+            </strong>
+          </span>
+        </div>
+      </div>
+
+      <div>
+        <p class="label" style="margin-bottom:12px">
+          <span class="ml active" data-lang="es">Cómo funciona</span>
+          <span class="ml" data-lang="ca">Com funciona</span>
+          <span class="ml" data-lang="en">How it works</span>
+        </p>
+        <h2 class="heading-2" style="margin-bottom:36px">
+          <span class="ml active" data-lang="es">De la primera visita a sentirte bien, sin rodeos</span>
+          <span class="ml" data-lang="ca">De la primera visita a sentir-te bé, sense voltes</span>
+          <span class="ml" data-lang="en">From the first visit to feeling good, no detours</span>
+        </h2>
+
+        <div class="how__steps">
+          <div class="step">
+            <span class="step__num">01</span>
+            <div class="step__body">
+              <p class="step__title">
+                <span class="ml active" data-lang="es">Reserva online en menos de 2 minutos</span>
+                <span class="ml" data-lang="ca">Reserva online en menys de 2 minuts</span>
+                <span class="ml" data-lang="en">Book online in under 2 minutes</span>
+              </p>
+              <p class="body-sm">
+                <span class="ml active" data-lang="es">Elige el día y la hora que más te convengan. Sin llamadas, sin listas de espera.</span>
+                <span class="ml" data-lang="ca">Tria el dia i l'hora que més et convinguin. Sense trucades, sense llistes d'espera.</span>
+                <span class="ml" data-lang="en">Choose the day and time that suits you. No phone calls, no waiting lists.</span>
+              </p>
+            </div>
+          </div>
+
+          <div class="step">
+            <span class="step__num">02</span>
+            <div class="step__body">
+              <p class="step__title">
+                <span class="ml active" data-lang="es">Primera visita: te escuchamos de verdad</span>
+                <span class="ml" data-lang="ca">Primera visita: t'escoltem de debò</span>
+                <span class="ml" data-lang="en">First visit: we actually listen to you</span>
+              </p>
+              <p class="body-sm">
+                <span class="ml active" data-lang="es">Valoración completa de tu historial, tus hábitos y tu dolor. La sesión no empieza en 10 minutos — empieza desde el principio.</span>
+                <span class="ml" data-lang="ca">Valoració completa del teu historial, els teus hàbits i el teu dolor. La sessió no comença en 10 minuts — comença des del principi.</span>
+                <span class="ml" data-lang="en">Full assessment of your history, habits and pain. The session doesn't start in 10 minutes — it starts from the beginning.</span>
+              </p>
+            </div>
+          </div>
+
+          <div class="step">
+            <span class="step__num">03</span>
+            <div class="step__body">
+              <p class="step__title">
+                <span class="ml active" data-lang="es">Tratamiento y plan de seguimiento claro</span>
+                <span class="ml" data-lang="ca">Tractament i pla de seguiment clar</span>
+                <span class="ml" data-lang="en">Treatment and a clear follow-up plan</span>
+              </p>
+              <p class="body-sm">
+                <span class="ml active" data-lang="es">Sales de la consulta sabiendo exactamente qué has trabajado, por qué y qué sigue. Sin ambigüedad.</span>
+                <span class="ml" data-lang="ca">Surts de la consulta sabent exactament què has treballat, per què i què segueix. Sense ambigüitat.</span>
+                <span class="ml" data-lang="en">You leave knowing exactly what we worked on, why, and what comes next. No ambiguity.</span>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top:36px">
+          <a href="#reserva" class="btn btn--primary">
+            <span class="ml active" data-lang="es">Empezar ahora</span>
+            <span class="ml" data-lang="ca">Començar ara</span>
+            <span class="ml" data-lang="en">Get started</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     TESTIMONIALS
+══════════════════════════════════════ -->
+<section class="section section--alt" id="testimonios">
+  <div class="container">
+
+    <div class="testimonials__header">
+      <p class="label" style="margin-bottom:12px">
+        <span class="ml active" data-lang="es">Lo que dicen los pacientes</span>
+        <span class="ml" data-lang="ca">El que diuen els pacients</span>
+        <span class="ml" data-lang="en">What patients say</span>
+      </p>
+      <h2 class="heading-2">
+        <span class="ml active" data-lang="es">Resultados reales, no promesas</span>
+        <span class="ml" data-lang="ca">Resultats reals, no promeses</span>
+        <span class="ml" data-lang="en">Real results, not promises</span>
+      </h2>
+    </div>
+
+    <div class="testimonials__grid">
+
+      <div class="testimonial-card">
+        <div class="testimonial-card__quote">"</div>
+        <p class="testimonial-card__text">
+          <span class="ml active" data-lang="es">Gran profesional. El trato es cercano desde el primer momento y los resultados no tardan en llegar. 100% recomendable sin ninguna duda.</span>
+          <span class="ml" data-lang="ca">Gran professional. El tracte és proper des del primer moment i els resultats no tarden a arribar. 100% recomanable sense cap dubte.</span>
+          <span class="ml" data-lang="en">A great professional. The personal touch is there from day one and the results come quickly. 100% recommended without hesitation.</span>
+        </p>
+        <div class="testimonial-card__author">
+          <div class="testimonial-card__avatar">M</div>
+          <div>
+            <p class="testimonial-card__name">Manolo Casto</p>
+            <p class="testimonial-card__stars">★★★★★</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="testimonial-card__quote">"</div>
+        <p class="testimonial-card__text">
+          <span class="ml active" data-lang="es">Buen profesional y trato cercano. Te explica exactamente qué está haciendo y por qué. Muy recomendable si buscas algo más que una sala masificada.</span>
+          <span class="ml" data-lang="ca">Bon professional i tracte proper. T'explica exactament què fa i per què. Molt recomanable si busques alguna cosa més que una sala massificada.</span>
+          <span class="ml" data-lang="en">A good professional with a personal touch. Explains exactly what they're doing and why. Highly recommended if you want more than a crowded clinic.</span>
+        </p>
+        <div class="testimonial-card__author">
+          <div class="testimonial-card__avatar">H</div>
+          <div>
+            <p class="testimonial-card__name">Héctor Salas</p>
+            <p class="testimonial-card__stars">★★★★★</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card" style="background:var(--navy); border-color:transparent;">
+        <div class="testimonial-card__quote" style="color:rgba(255,255,255,.3)">"</div>
+        <p class="testimonial-card__text" style="color:rgba(255,255,255,.85)">
+          <span class="ml active" data-lang="es">5 reseñas en Facebook · 100% recomendado. Empieza tu experiencia y deja la tuya.</span>
+          <span class="ml" data-lang="ca">5 ressenyes a Facebook · 100% recomanat. Comença la teva experiència i deixa la teva.</span>
+          <span class="ml" data-lang="en">5 reviews on Facebook · 100% recommended. Start your experience and leave yours.</span>
+        </p>
+        <a href="https://www.facebook.com/people/Fiosan/100063927045512/" target="_blank" rel="noopener" class="btn" style="background:rgba(255,255,255,.15); color:#fff; margin-bottom:16px;">
+          <svg viewBox="0 0 24 24" fill="currentColor" style="width:18px;height:18px;"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          <span class="ml active" data-lang="es">Ver reseñas en Facebook</span>
+          <span class="ml" data-lang="ca">Veure ressenyes a Facebook</span>
+          <span class="ml" data-lang="en">See Facebook reviews</span>
+        </a>
+        <div style="display:flex; gap:4px;">
+          <span style="color:#F59E0B; font-size:1.1rem;">★★★★★</span>
+          <span style="color:rgba(255,255,255,.6); font-size:.85rem; align-self:center; margin-left:6px;">5 reseñas</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     FAQ
+══════════════════════════════════════ -->
+<section class="section" id="faq">
+  <div class="container">
+    <div class="faq__inner">
+
+      <div class="faq__sidebar">
+        <p class="label" style="margin-bottom:12px">FAQ</p>
+        <h2 class="heading-2" style="margin-bottom:20px">
+          <span class="ml active" data-lang="es">Lo más habitual que nos preguntan</span>
+          <span class="ml" data-lang="ca">El més habitual que ens pregunten</span>
+          <span class="ml" data-lang="en">The questions we get most often</span>
+        </h2>
+        <p class="body-lg" style="margin-bottom:32px">
+          <span class="ml active" data-lang="es">¿Algo más? Escríbenos por WhatsApp — respondemos rápido.</span>
+          <span class="ml" data-lang="ca">Alguna altra cosa? Escriu-nos per WhatsApp — responem ràpid.</span>
+          <span class="ml" data-lang="en">Anything else? Message us on WhatsApp — we reply fast.</span>
+        </p>
+        <a href="https://wa.me/34633562964?text=Hola,%20tengo%20una%20pregunta%20sobre%20Fiosan" target="_blank" rel="noopener" class="btn btn--outline">
+          <svg viewBox="0 0 24 24" fill="currentColor" style="width:18px;height:18px;color:#25D366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0 0 20.885 3.488"/></svg>
+          <span class="ml active" data-lang="es">Preguntar por WhatsApp</span>
+          <span class="ml" data-lang="ca">Preguntar per WhatsApp</span>
+          <span class="ml" data-lang="en">Ask on WhatsApp</span>
+        </a>
+      </div>
+
+      <div class="faq__list">
+
+        <div class="faq__item">
+          <button class="faq__question" aria-expanded="false">
+            <span class="ml active" data-lang="es">¿Cuánto cuesta la primera visita?</span>
+            <span class="ml" data-lang="ca">Quant costa la primera visita?</span>
+            <span class="ml" data-lang="en">How much does the first visit cost?</span>
+            <svg class="faq__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq__answer">
+            <div class="faq__answer-inner">
+              <span class="ml active" data-lang="es">La primera visita incluye valoración completa y la primera sesión de tratamiento. Para conocer el precio actualizado, puedes llamar o reservar online — siempre te informamos antes de empezar, sin sorpresas.</span>
+              <span class="ml" data-lang="ca">La primera visita inclou valoració completa i la primera sessió de tractament. Per conèixer el preu actualitzat, pots trucar o reservar en línia — sempre t'informem abans de començar, sense sorpreses.</span>
+              <span class="ml" data-lang="en">The first visit includes a full assessment and the first treatment session. For the current price, you can call or book online — we always let you know before we begin, no surprises.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq__item">
+          <button class="faq__question" aria-expanded="false">
+            <span class="ml active" data-lang="es">¿Necesito derivación médica para venir?</span>
+            <span class="ml" data-lang="ca">Necessito derivació mèdica per venir?</span>
+            <span class="ml" data-lang="en">Do I need a doctor's referral?</span>
+            <svg class="faq__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq__answer">
+            <div class="faq__answer-inner">
+              <span class="ml active" data-lang="es">No, puedes venir directamente sin receta ni volante médico. Si tienes informes previos, radiografías o resonancias, tráelos — nos ayudan a orientar mejor el tratamiento. Pero no son obligatorios.</span>
+              <span class="ml" data-lang="ca">No, pots venir directament sense recepta ni volant mèdic. Si tens informes previs, radiografies o resonàncies, porta'ls — ens ajuden a orientar millor el tractament. Però no són obligatoris.</span>
+              <span class="ml" data-lang="en">No, you can come directly without a prescription or medical referral. If you have previous reports, X-rays or MRIs, bring them — they help us guide the treatment better. But they're not required.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq__item">
+          <button class="faq__question" aria-expanded="false">
+            <span class="ml active" data-lang="es">¿Cuánto dura cada sesión?</span>
+            <span class="ml" data-lang="ca">Quant dura cada sessió?</span>
+            <span class="ml" data-lang="en">How long does each session last?</span>
+            <svg class="faq__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq__answer">
+            <div class="faq__answer-inner">
+              <span class="ml active" data-lang="es">Las sesiones duran entre 45 y 60 minutos. La primera visita suele ser algo más larga porque incluye la valoración inicial. Nunca te apresuramos — el tiempo es tuyo.</span>
+              <span class="ml" data-lang="ca">Les sessions duren entre 45 i 60 minuts. La primera visita sol ser una mica més llarga perquè inclou la valoració inicial. Mai t'apressem — el temps és teu.</span>
+              <span class="ml" data-lang="en">Sessions last between 45 and 60 minutes. The first visit tends to be a little longer as it includes the initial assessment. We never rush you — the time is yours.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq__item">
+          <button class="faq__question" aria-expanded="false">
+            <span class="ml active" data-lang="es">¿Tratan mi tipo de dolencia?</span>
+            <span class="ml" data-lang="ca">Tracten el meu tipus de dolència?</span>
+            <span class="ml" data-lang="en">Do you treat my kind of condition?</span>
+            <svg class="faq__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq__answer">
+            <div class="faq__answer-inner">
+              <span class="ml active" data-lang="es">Tratamos dolor de espalda y cervical, lesiones deportivas, hernias, ciática, tendinitis, cefaleas, contracturas, dolor postparto, problemas digestivos con origen postural y mucho más. Si tienes dudas, escríbenos y te decimos si podemos ayudarte.</span>
+              <span class="ml" data-lang="ca">Tractem dolor d'esquena i cervical, lesions esportives, hèrnies, ciàtica, tendinitis, cefalees, contractures, dolor postpart, problemes digestius amb origen postural i molt més. Si tens dubtes, escriu-nos i et diem si podem ajudar-te.</span>
+              <span class="ml" data-lang="en">We treat back and neck pain, sports injuries, hernias, sciatica, tendinitis, headaches, contractures, post-partum pain, digestive issues with a postural origin and much more. If you're unsure, message us and we'll let you know if we can help.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq__item">
+          <button class="faq__question" aria-expanded="false">
+            <span class="ml active" data-lang="es">¿Qué debo llevar a la primera visita?</span>
+            <span class="ml" data-lang="ca">Què he de portar a la primera visita?</span>
+            <span class="ml" data-lang="en">What should I bring to my first visit?</span>
+            <svg class="faq__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq__answer">
+            <div class="faq__answer-inner">
+              <span class="ml active" data-lang="es">Ropa cómoda y holgada. Si tienes informes médicos, radiografías u otras pruebas de imagen, tráelas. Nada más. Si el área a tratar es difícil de acceder, avísanos y lo preparamos.</span>
+              <span class="ml" data-lang="ca">Roba còmoda i ampla. Si tens informes mèdics, radiografies o altres proves d'imatge, porta-les. Res més. Si l'àrea a tractar és difícil d'accedir, avisa'ns i ho preparem.</span>
+              <span class="ml" data-lang="en">Comfortable, loose-fitting clothing. If you have medical reports, X-rays or other imaging, bring them along. That's it. If the area to be treated is difficult to access, let us know and we'll prepare accordingly.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq__item">
+          <button class="faq__question" aria-expanded="false">
+            <span class="ml active" data-lang="es">¿Qué pasa si necesito cancelar mi cita?</span>
+            <span class="ml" data-lang="ca">Què passa si necessito cancel·lar la meva cita?</span>
+            <span class="ml" data-lang="en">What if I need to cancel my appointment?</span>
+            <svg class="faq__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq__answer">
+            <div class="faq__answer-inner">
+              <span class="ml active" data-lang="es">Sin problema. Solo te pedimos que avises con al menos 24 horas de antelación para poder ofrecer el hueco a otro paciente. Puedes cancelar desde el enlace en el correo de confirmación o escribirnos por WhatsApp.</span>
+              <span class="ml" data-lang="ca">Sense problema. Només et demanem que aviïs amb almenys 24 hores d'antelació per poder oferir el lloc a un altre pacient. Pots cancel·lar des de l'enllaç al correu de confirmació o escriure'ns per WhatsApp.</span>
+              <span class="ml" data-lang="en">No problem. We just ask that you let us know at least 24 hours in advance so we can offer the slot to another patient. You can cancel via the link in your confirmation email or message us on WhatsApp.</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     CONTACT + MAP
+══════════════════════════════════════ -->
+<section class="section section--alt" id="contacto">
+  <div class="container">
+
+    <p class="label" style="margin-bottom:12px; text-align:center">
+      <span class="ml active" data-lang="es">Dónde estamos</span>
+      <span class="ml" data-lang="ca">On som</span>
+      <span class="ml" data-lang="en">Where to find us</span>
+    </p>
+    <h2 class="heading-2" style="text-align:center; margin-bottom:56px">
+      <span class="ml active" data-lang="es">Nos encontrarás en el corazón de Terrassa</span>
+      <span class="ml" data-lang="ca">Ens trobaràs al cor de Terrassa</span>
+      <span class="ml" data-lang="en">Find us in the heart of Terrassa</span>
+    </h2>
+
+    <div class="contact__inner">
+      <div class="contact__info">
+
+        <div class="contact__detail">
+          <div class="contact__detail-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <p class="contact__detail-label">
+              <span class="ml active" data-lang="es">Dirección</span>
+              <span class="ml" data-lang="ca">Adreça</span>
+              <span class="ml" data-lang="en">Address</span>
+            </p>
+            <p class="contact__detail-value">Carretera Matadepera, 305, local<br>Terrassa, Barcelona</p>
+          </div>
+        </div>
+
+        <div class="contact__detail">
+          <div class="contact__detail-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9a16 16 0 0 0 6 6l1.27-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <div>
+            <p class="contact__detail-label">
+              <span class="ml active" data-lang="es">Teléfono / WhatsApp</span>
+              <span class="ml" data-lang="ca">Telèfon / WhatsApp</span>
+              <span class="ml" data-lang="en">Phone / WhatsApp</span>
+            </p>
+            <a href="tel:+34633562964" class="contact__detail-value" style="text-decoration:underline; text-underline-offset:3px;">633 56 29 64</a>
+          </div>
+        </div>
+
+        <div class="contact__detail">
+          <div class="contact__detail-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div>
+            <p class="contact__detail-label">
+              <span class="ml active" data-lang="es">Horario</span>
+              <span class="ml" data-lang="ca">Horari</span>
+              <span class="ml" data-lang="en">Opening hours</span>
+            </p>
+            <p class="contact__detail-value">
+              <span class="ml active" data-lang="es">Lunes a viernes · 9:00 – 20:00</span>
+              <span class="ml" data-lang="ca">Dilluns a divendres · 9:00 – 20:00</span>
+              <span class="ml" data-lang="en">Monday to Friday · 9:00 – 20:00</span>
+            </p>
+          </div>
+        </div>
+
+        <div class="contact__detail">
+          <div class="contact__detail-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor" style="color:#1877F2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </div>
+          <div>
+            <p class="contact__detail-label">Facebook</p>
+            <a href="https://www.facebook.com/people/Fiosan/100063927045512/" target="_blank" rel="noopener" class="contact__detail-value" style="text-decoration:underline; text-underline-offset:3px;">
+              <span class="ml active" data-lang="es">Fiosan en Facebook</span>
+              <span class="ml" data-lang="ca">Fiosan a Facebook</span>
+              <span class="ml" data-lang="en">Fiosan on Facebook</span>
+            </a>
+          </div>
+        </div>
+
+        <a href="#reserva" class="btn btn--primary" style="align-self:flex-start;">
+          <span class="ml active" data-lang="es">Reservar cita online</span>
+          <span class="ml" data-lang="ca">Reservar visita online</span>
+          <span class="ml" data-lang="en">Book online</span>
+        </a>
+
+      </div>
+
+      <div class="map-wrapper">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2985.6!2d2.007!3d41.570!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12a4980b1234abcd%3A0x0!2sCarretera+Matadepera+305%2C+Terrassa!5e0!3m2!1ses!2ses!4v1700000000000"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Fiosan — Carretera Matadepera 305, Terrassa"
+        ></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     BOOKING / CALENDLY
+══════════════════════════════════════ -->
+<section class="section booking" id="reserva">
+  <div class="container">
+    <div class="booking__header">
+      <p class="label booking__label" style="margin-bottom:12px">
+        <span class="ml active" data-lang="es">Reserva online</span>
+        <span class="ml" data-lang="ca">Reserva online</span>
+        <span class="ml" data-lang="en">Book online</span>
+      </p>
+      <h2 class="heading-2" style="margin-bottom:12px; color:white">
+        <span class="ml active" data-lang="es">Elige tu día y tu hora</span>
+        <span class="ml" data-lang="ca">Tria el teu dia i la teva hora</span>
+        <span class="ml" data-lang="en">Pick your day and time</span>
+      </h2>
+      <p class="body-lg" style="color:rgba(255,255,255,.55)">
+        <span class="ml active" data-lang="es">Sin llamadas, sin esperas. Confirmación inmediata en tu correo.</span>
+        <span class="ml" data-lang="ca">Sense trucades, sense esperes. Confirmació immediata al teu correu.</span>
+        <span class="ml" data-lang="en">No phone calls, no waiting. Instant confirmation in your inbox.</span>
+      </p>
+    </div>
+    <div class="calendly-inline-widget" data-url="https://calendly.com/elreda1998/fisioterapia-anna-tubau-clone" style="min-width:320px;height:700px;border-radius:12px;overflow:hidden;"></div>
+    <script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     FOOTER
+══════════════════════════════════════ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__inner">
+
+      <div class="footer__brand">
+        <div class="footer__brand-mark">
+          <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2C8 2 4 6 4 10c0 5 8 12 8 12s8-7 8-12c0-4-4-8-8-8z"/>
+            <path d="M12 7v5M9.5 9.5l2.5 2.5 2.5-2.5"/>
+          </svg>
+        </div>
+        <span class="footer__name">Fiosan</span>
+      </div>
+
+      <p class="footer__legal">
+        <span class="ml active" data-lang="es">© 2025 Fiosan · Fisioteràpia i Osteopatia · Terrassa</span>
+        <span class="ml" data-lang="ca">© 2025 Fiosan · Fisioteràpia i Osteopatia · Terrassa</span>
+        <span class="ml" data-lang="en">© 2025 Fiosan · Physiotherapy & Osteopathy · Terrassa</span>
+      </p>
+
+      <div class="footer__socials">
+        <a href="https://www.facebook.com/people/Fiosan/100063927045512/" target="_blank" rel="noopener" class="footer__social" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a href="https://wa.me/34633562964?text=Hola,%20quiero%20información%20sobre%20Fiosan" target="_blank" rel="noopener" class="footer__social" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0 0 20.885 3.488"/></svg>
+        </a>
+        <a href="tel:+34633562964" class="footer__social" aria-label="Llamar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9a16 16 0 0 0 6 6l1.27-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </a>
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+
+<!-- ══════════════════════════════════════
+     WHATSAPP FLOATING BUTTON
+══════════════════════════════════════ -->
+<a
+  href="https://wa.me/34633562964?text=Hola,%20me%20gustaría%20pedir%20información%20sobre%20Fiosan"
+  class="whatsapp-btn"
+  target="_blank"
+  rel="noopener"
+  aria-label="Contactar por WhatsApp"
+>
+  <svg viewBox="0 0 24 24" fill="currentColor">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0 0 20.885 3.488"/>
+  </svg>
+</a>
+
+
+<!-- ══════════════════════════════════════
+     JAVASCRIPT
+══════════════════════════════════════ -->
+<script>
+(function () {
+  'use strict';
+
+  /* ── CURRENT LANG ── */
+  let currentLang = 'es';
+
+  /* ── LANGUAGE SWITCH ── */
+  function setLang(lang) {
+    currentLang = lang;
+
+    // Toggle .active on all .ml elements
+    document.querySelectorAll('.ml').forEach(el => {
+      el.classList.toggle('active', el.dataset.lang === lang);
+    });
+
+    // Update all lang selectors (desktop + mobile)
+    document.querySelectorAll('[data-lang-select]').forEach(btn => {
+      btn.classList.toggle('active', btn.dataset.langSelect === lang);
+    });
+
+    // Update html lang attr
+    document.documentElement.lang = lang;
+
+    // Update nav CTA text
+    const ctaTexts = { es: 'Reservar cita', ca: 'Reservar visita', en: 'Book now' };
+    document.querySelectorAll('#navCta, #mobileNavCta').forEach(el => {
+      el.textContent = ctaTexts[lang];
+    });
+
+    // Update nav link text
+    const navTexts = {
+      services: { es: 'Servicios',       ca: 'Serveis',         en: 'Services' },
+      how:      { es: 'Cómo funciona',   ca: 'Com funciona',    en: 'How it works' },
+      faq:      { es: 'FAQ',             ca: 'FAQ',             en: 'FAQ' },
+      contact:  { es: 'Contacto',        ca: 'Contacte',        en: 'Contact' },
+    };
+    document.querySelectorAll('[data-nav]').forEach(el => {
+      const key = el.dataset.nav;
+      if (navTexts[key]) el.textContent = navTexts[key][lang];
+    });
+
+    // Store preference
+    try { localStorage.setItem('fiosan_lang', lang); } catch(e) {}
+  }
+
+  // Wire lang selector buttons
+  document.querySelectorAll('[data-lang-select]').forEach(btn => {
+    btn.addEventListener('click', () => setLang(btn.dataset.langSelect));
+  });
+
+  // Init
+  const saved = (() => { try { return localStorage.getItem('fiosan_lang'); } catch(e) { return null; } })();
+  setLang(saved || 'es');
+
+
+  /* ── NAVBAR SCROLL ── */
+  const nav = document.getElementById('mainNav');
+  const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 20);
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+
+  /* ── HAMBURGER / MOBILE MENU ── */
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobileMenu');
+
+  hamburger.addEventListener('click', () => {
+    const open = mobileMenu.classList.toggle('open');
+    hamburger.classList.toggle('open', open);
+    hamburger.setAttribute('aria-expanded', open);
+  });
+
+  // Close on link click
+  mobileMenu.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      mobileMenu.classList.remove('open');
+      hamburger.classList.remove('open');
+    });
+  });
+
+  // Close on outside click
+  document.addEventListener('click', e => {
+    if (!nav.contains(e.target) && !mobileMenu.contains(e.target)) {
+      mobileMenu.classList.remove('open');
+      hamburger.classList.remove('open');
+    }
+  });
+
+
+  /* ── FAQ ACCORDION ── */
+  document.querySelectorAll('.faq__question').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.faq__item');
+      const isOpen = item.classList.contains('open');
+
+      // Close all
+      document.querySelectorAll('.faq__item').forEach(i => i.classList.remove('open'));
+      document.querySelectorAll('.faq__question').forEach(b => b.setAttribute('aria-expanded', 'false'));
+
+      // Open this one if was closed
+      if (!isOpen) {
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+
+
+  /* ── SMOOTH SCROLL FOR HASH LINKS ── */
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener('click', e => {
+      const target = document.querySelector(link.getAttribute('href'));
+      if (!target) return;
+      e.preventDefault();
+      const top = target.getBoundingClientRect().top + window.scrollY - (parseInt(getComputedStyle(document.documentElement).getPropertyValue('--nav-h')) || 72);
+      window.scrollTo({ top, behavior: 'smooth' });
+    });
+  });
+
+})();
+</script>
+
+</body>
+</html>
